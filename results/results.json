@@ -1,0 +1,14 @@
+{
+  "sigma": 1.5,
+  "alpha": 3.0,
+  "depth_d": 20,
+  "runs_per_cell": 20,
+  "budget": 5000,
+  "b_max_sim": 12,
+  "gauss_medT_b2": 26.0,
+  "lomax_medT_b2": 23.0,
+  "gauss_medT_bmax": 327.0,
+  "lomax_medT_bmax": 46.0,
+  "censored_frac": 0.0458,
+  "crossover_b": 60
+}
